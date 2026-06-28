@@ -1,5 +1,10 @@
 # SSH-Brute-Force-Detector
 
+📘 SSH Brute Force Detector 
+
+It is an advanced, real‑time intrusion prevention tool specifically designed to detect and actively block SSH brute‑force attacks. SSH (Secure Shell) is one of the most frequently targeted services on the internet, with automated bots constantly scanning for weak credentials. This tool monitors authentication logs, analyses failed login attempts, and automatically applies network‑level blocks to offending IP addresses, providing an essential layer of defence for any server exposed to the internet.
+
+
 
 🎯 Objective
 
